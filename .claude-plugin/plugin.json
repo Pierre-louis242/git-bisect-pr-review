@@ -1,0 +1,8 @@
+{
+  "name": "git-bisect-pr-review",
+  "description": "Two focused skills: (1) automated git bisect for regression hunting, and (2) structured PR review with inline commenting, approval, and merge. Requires gh CLI.",
+  "version": "1.2.0",
+  "author": { "name": "Pilou" },
+  "repository": { "type": "git", "url": "https://github.com/Pierre-louis242/git-bisect-pr-review" },
+  "license": "MIT"
+}
